@@ -1,5 +1,6 @@
 mod day_01;
 mod day_02;
+mod day_03;
 mod input;
 
 fn main() {
@@ -12,6 +13,7 @@ fn main() {
     let result = match day {
         1 => Ok((day_01::part_1(), day_01::part_2())),
         2 => Ok((day_02::part_1(), day_02::part_2())),
+        3 => Ok((day_03::part_1(), day_03::part_2())),
         _ => Err("day {day} not implemented"),
     };
 
